@@ -71,6 +71,7 @@ class Television(QMainWindow, Ui_MainWindow):
             if self.__muted is True:
                 self.__muted = False
                 self.label_mute.setText('Mute: Off')
+                self.label_volumenumber.setText(f'Volume : {self.__volume}')
                 self.button_volumeup.setEnabled(True)
                 self.button_volumedown.setEnabled(True)
                 self.slider_volume.setEnabled(True)
