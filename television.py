@@ -114,6 +114,7 @@ class Television(QMainWindow, Ui_MainWindow):
         :return: None
         """
         if self.__status is True:
+            self.label_error.clear()
             if self.__channel < Television.MAX_CHANNEL:
                 self.__channel += 1
                 self.label_channelnumber.setText(f'Channel : {self.__channel}')
@@ -129,6 +130,7 @@ class Television(QMainWindow, Ui_MainWindow):
         :return: None
         """
         if self.__status is True:
+            self.label_error.clear()
             if self.__channel > Television.MIN_CHANNEL:
                 self.__channel -= 1
                 self.label_channelnumber.setText(f'Channel : {self.__channel}')
@@ -161,6 +163,7 @@ class Television(QMainWindow, Ui_MainWindow):
         :return: None
         """
         if self.__status is True:
+            self.label_error.clear()
             self.__muted = False
             self.label_mute.setText('Mute: Off')
             if self.__volume < Television.MAX_VOLUME:
@@ -174,6 +177,7 @@ class Television(QMainWindow, Ui_MainWindow):
         :return: None
         """
         if self.__status is True:
+            self.label_error.clear()
             self.__muted = False
             self.label_mute.setText('Mute: Off')
             if self.__volume > Television.MIN_VOLUME:
@@ -189,6 +193,7 @@ class Television(QMainWindow, Ui_MainWindow):
         :return: None
         """
         if self.__status is True:
+            self.label_error.clear()
             self.__volume = new_volume
 
             self.__muted = False
